@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hug Day 💗</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  width: 350px;
+}
+
+h1 {
+  color: #ff4d6d;
+  margin-bottom: 20px;
+}
+
+img {
+  width: 200px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+.no {
+  background: #ddd;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>Hey, it's Hug Day 💗</h1>
+  <p>Do you want a hug?</p>
+
+  <!-- Replace hug.jpg with your image name -->
+  <img src="hug.jpg" alt="Hug Image">
+
+  <br>
+
+  <button class="yes" onclick="goToPage2()">Yes 🤗</button>
+  <button class="no" onclick="denyHug()">No 🙈</button>
+</div>
+
+<script>
+function goToPage2() {
+  window.location.href = "page2.html";
+}
+
+function denyHug() {
+  alert("You should not deny such a warm hug 😌💗");
+}
+</script>
+
+</body>
+</html>
